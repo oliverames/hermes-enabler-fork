@@ -6,7 +6,7 @@
 
 ---
 
-> **Archived.** I'm not working on this fork anymore.
+> **Archived.** I only used this to build the app for myself, and the original has moved on since.
 
 This is my fork of [HermesEnabler](https://github.com/pookjw/HermesEnabler) by pookjw, which turns on the Hermès watch faces on any Apple Watch.
 
